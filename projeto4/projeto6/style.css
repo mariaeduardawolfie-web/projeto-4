@@ -1,0 +1,125 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-image: url('./baixados\ \(2\).jpeg');
+    background-size: cover;        
+    background-position: center;  
+    background-repeat: no-repeat;  
+    background-attachment: fixed;  
+
+    width: 100vw;
+    height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-family: 'Open Sans', sans-serif;
+}
+
+
+main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.title {
+    color: #00c8ff;
+    font-size: calc(4vw + 20px);
+    margin-bottom: 60px;
+
+    text-shadow:
+        0 0 20px #00c8ff,
+        0 0 40px #00aaff,
+        0 0 70px #0088dd;
+
+    animation: pulsarTitulo 2s infinite alternate;
+}
+
+@keyframes pulsarTitulo {
+    0% {
+        text-shadow: 0 0 10px #004477;
+        color: #0088dd;
+    }
+    100% {
+        text-shadow: 0 0 40px #00c8ff;
+        color: #00e0ff;
+    }
+}
+
+.container {
+    width: 100%;
+    height: auto;
+
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+
+    padding: 20px;
+
+    overflow-x: auto;
+}
+
+.key {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    width: 130px;
+    height: 130px;
+
+    background: #000917;
+    border: 3px solid #00aaff;
+    border-radius: 12px;
+
+    color: #c8f7ff;
+    font-size: 4rem;
+
+    text-shadow:
+        0 0 10px #00aaff,
+        0 0 20px #0088dd;
+
+    cursor: pointer;
+    user-select: none;
+    transition: transform .2s, box-shadow .2s;
+
+    animation: brilhoQuadrado 2s infinite alternate;
+}
+
+@keyframes brilhoQuadrado {
+    0% {
+        box-shadow:
+            0 0 10px #003355,
+            inset 0 0 10px #001122;
+        border-color: #004477;
+        color: #8ad8ff;
+    }
+    100% {
+        box-shadow:
+            0 0 20px #00c8ff,
+            inset 0 0 20px #00aaff;
+        border-color: #00c8ff;
+        color: white;
+    }
+}
+
+.active {
+    transform: scale(1.3);
+
+    box-shadow:
+        0 0 40px #33ccff,
+        inset 0 0 40px #00aaff,
+        0 0 80px #00aaff;
+
+    border-color: #66ddff;
+    color: white;
+}
